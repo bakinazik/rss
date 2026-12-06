@@ -140,6 +140,7 @@ RSS bağlantısını aradığın sitenin adresini aşağıdaki siteye yapıştı
 | Techolay | https://techolay.net/feed/ |
 | Technopat | https://www.technopat.net/feed/ |
 | TechTurco | https://www.techturco.com/rss |
+| Techzone | https://techzone.az/tr/feed/ |
 | Teknoblog | https://www.teknoblog.com/feed/ |
 | TeknoBurada | https://www.teknoburada.net/feed/ |
 | Teknodiot | https://teknodiot.com/feed/ |
