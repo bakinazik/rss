@@ -93,6 +93,7 @@ RSS bağlantısını aradığın sitenin adresini aşağıdaki siteye yapıştı
 | Bilim ve Gelecek | https://bilimvegelecek.com.tr/index.php/feed/ |
 | Bilimoloji | https://www.bilimoloji.com/feed/ |
 | Bilimup | https://www.bilimup.com/rss.xml |
+| Bilim ve Teknoloji | https://www.bilimveteknoloji.com/rss/ |
 | Euronews Çevre | https://tr.euronews.com/rss?level=theme&name=earth-news |
 | Euronews Doğa | https://tr.euronews.com/rss?level=theme&name=nature |
 | Euronews Su | https://tr.euronews.com/rss?level=theme&name=water |
@@ -107,6 +108,7 @@ RSS bağlantısını aradığın sitenin adresini aşağıdaki siteye yapıştı
 | Matematiksel | https://www.matematiksel.org/feed |
 | Moletik | https://moletik.com/feed/ |
 | Sarkaç | https://sarkac.org/feed/ |
+| Tübitak Bilim ve Teknik | https://bilimteknik.tubitak.gov.tr/feed/ |
 
 # Teknoloji
 
