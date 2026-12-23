@@ -207,6 +207,7 @@ RSS bağlantısını aradığın sitenin adresini aşağıdaki siteye yapıştı
 | Artkolik | https://www.artkolik.net/feed |
 | Argonotlar | https://argonotlar.com/feed/ |
 | Arkitera | https://www.arkitera.com/feed/ |
+| Box Office Türkiye | https://boxofficeturkiye.com/feed/news.atom |
 | Bant Mag | https://bantmag.com/feed/ |
 | Binbir Kitap | https://binbirkitap.net/feed/ |
 | Bir Baba Indie | https://www.birbabaindie.com/feed/ |
@@ -222,6 +223,7 @@ RSS bağlantısını aradığın sitenin adresini aşağıdaki siteye yapıştı
 | Euronews Sanat | https://tr.euronews.com/rss?level=theme&name=art |
 | Euronews Tasarım | https://tr.euronews.com/rss?level=theme&name=design |
 | Eventmag | https://eventmag.co/feed/ |
+| Film Hafızası | https://filmhafizasi.com/feed/ |
 | Fikir Turu | https://fikirturu.com/feed/ |
 | Kayıp Rıhtım Haftalık Kitap Önerisi | https://kayiprihtim.com/category/kayip-rihtim/kayip-rihtim-oneriyor/feed/ |
 | Kilikya Dergisi | https://dergipark.org.tr/tr/pub/kilikya/rss/lastissue/tr |
@@ -236,10 +238,14 @@ RSS bağlantısını aradığın sitenin adresini aşağıdaki siteye yapıştı
 | Mimarizm | https://www.mimarizm.com/RSS/Content.aspx |
 | Mitoloji | https://mitoloji.org.tr/feed/ |
 | Mürekkep Haber | https://www.murekkephaber.com/rss.xml |
+| Othon Cinema | https://othoncinema.com/feed/ |
+| Oscar Boy | https://www.oscarboy.com/feed/ |
 | Nouvart | https://www.nouvart.net/feed/ |
 | Öncül | https://onculanalitikfelsefe.com/feed/ |
 | Play Tuşu | https://playtusu.com/feed/ |
 | Rotka | https://www.rotka.org/feed/ |
+| Sinema TV | https://blog.sinematv.com.tr/feed/ |
+| Mümkün Mertebe | https://www.serteli.com/feeds/posts/default?alt=rss |
 | Sosyal Bilimler | https://www.sosyalbilimler.org/feed/ |
 | Tarihistan | https://www.tarihistan.org/rss |
 | Terrabayt | https://terrabayt.com/feed |
