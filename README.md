@@ -197,6 +197,7 @@ RSS bağlantısını aradığın sitenin adresini aşağıdaki siteye yapıştı
 | Site Adı | RSS Bağlantısı |
 |:-------- | -----------:|
 | 10layn | https://10layn.com/feed/ |
+| 221B Dergi | https://221bdergi.com/feed/ |
 | 2yaka | https://2yaka.org/feed/ |
 | 5Harfliler | https://www.5harfliler.com/feed/ |
 | Artdog | https://artdogistanbul.com/feed/ |
@@ -208,7 +209,6 @@ RSS bağlantısını aradığın sitenin adresini aşağıdaki siteye yapıştı
 | Bir Baba Indie | https://www.birbabaindie.com/feed/ |
 | Cafrande | https://www.cafrande.org/feed/ |
 | Cazkolik | https://cazkolik.com/rss.xml |
-| Çekiçle Felsefe | https://cekiclefelsefe.com/feed/ |
 | DeliKasap | https://www.delikasap.org/feed/ |
 | Edebi Bülten | https://edebibulten.com/feed/ |
 | Edebiyat Burada | https://edebiyatburada.com/feed/ |
@@ -223,6 +223,7 @@ RSS bağlantısını aradığın sitenin adresini aşağıdaki siteye yapıştı
 | Kayıp Rıhtım Haftalık Kitap Önerisi | https://kayiprihtim.com/category/kayip-rihtim/kayip-rihtim-oneriyor/feed/ |
 | Kilikya Dergisi | https://dergipark.org.tr/tr/pub/kilikya/rss/lastissue/tr |
 | Kitap Haber | https://www.kitaphaber.com.tr/feed |
+| Görüntü Dergi | https://www.goruntudergi.com/blog-feed.xml |
 | Görünüm Dergisi | https://dergipark.org.tr/tr/pub/gorunum/rss/lastissue/tr |
 | Gazete Sanat | https://www.gazetesanat.com/feed |
 | Hafta | https://www.hafta.com.tr/rss.xml |
